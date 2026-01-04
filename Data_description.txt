@@ -1,0 +1,49 @@
+Data Description
+This file contains data supporting the article ''Hybrid quark stars with quark-quark phase transition’'. Some data file names contain Chinese characters. This does not affect the content or structure of the data files. If you have any other problem, please feel free to contact me: zcyang@hust.edu.cn
+——————————————————————————————————————————————————————————————
+Data in file: data_fig1
+Each row of data represents:
+B_mevfm3, Ptrans_cgs, Δe_e, cQM, crit_list, lenmax, lenmin, twin, Ptrans_etrans, Mtrans_0, Mtrans_1, M_max, fall
+The definitions of the quantities are as follows.
+1. B_mevfm3, Ptrans_cgs, Δe_e, and cQM are EOS parameters of the MIT+CSS model. B_mevfm3 is in units of MeV/fm3, and Ptrans_cgs is given in cgs units.
+2. lenmax and lenmin represent the numbers of local maxima and local minima in the mass–radius (M–R) relation. They are used to avoid misidentifying twin stars due to insufficient numerical precision.
+3. twin indicates whether twin stars exist. twin = 1 means twin stars exist, while twin = 0 means no twin stars.
+4. Ptrans_etrans represents the ratio Ptrans / etrans.
+5. Mtrans_0 represents the phase transition mass.
+6. Mtrans_1 represents the point immediately after the phase transition mass in the M–R relation.
+7. M_max represents the maximum mass M_TOV.
+8. fall indicates whether the mass drops at the phase transition point. fall = 1 corresponds to a connected configuration, while fall = 0 corresponds to a disconnected configuration.
+Using Δe_e, Ptrans_etrans, and fall in the files “B50Cs1结果crit尝试比较真6补右总.txt” and  “B50Cs1_3结果crit尝试比较真6补右总.txt”, the red line in Fig. 1 can be verified.
+The following four files contain only the first nine columns:
+B50Cs1结果100.txt
+B50Cs1_3结果100.txt
+B50Cs1结果两条线5.txt
+B50Cs1_3结果两条线5.txt
+Using “B50Cs1结果100.txt” and “B50Cs1_3结果100.txt”, the green line in Fig. 1 can be obtained. When identifying twin stars, in the region of small Ptrans / etrans, the numerical precision may be insufficient. Therefore, files “B50Cs1结果两条线5.txt” and “B50Cs1_3结果两条线5.txt” are provided as supplementary data, where more central density values are taken when solving the TOV equations.
+————————————————————————————————————————————————————————————————
+Data in file: data_fig345
+Each row of data in the .txt files represents:
+Beff_crust_mev, Beff_core_mev, λ_bar_crust, λ_bar_core, twin, m_max, lamd_140_line, lenmax, lenmin, Mtrans, lenlamd_140
+The definitions of the quantities are as follows.
+1. Beff_crust_mev and Beff_core_mev are effective bag constants for the crust and the core, respectively, and are given in units of MeV/fm3.
+2. twin indicates whether twin stars exist. twin = 1 means twin stars exist, while twin = 0 means no twin stars.
+3. m_max represents the maximum mass M_TOV.
+4. lamd_140_line represents the tidal deformability of a 1.4 solar-mass neutron star.
+5. lenmax and lenmin represent the numbers of local maxima and local minima in the mass–radius relation, and are used to avoid misidentifying twin stars due to insufficient numerical precision.
+6. Mtrans represents the phase transition mass.
+7. lenlamd_140 represents the number of solutions corresponding to a mass of 1.4 solar masses. This number may be larger than one if twin stars exist.
+The data in this file correspond to Fig. 3, Fig. 4, and Fig. 5 in the paper.
+————————————————————————————————————————————————————————————————
+Data in file: data_fig6
+Each row of data represents Λ1.35 and fmode_2M.
+1. Λ1.35, the tidal deformability of a 1.35 solar-mass neutron star.
+2. fmode_2M, the f-mode frequency of a 2 solar-mass neutron star.
+————————————————————————————————————————————————————————————————
+Data in file: data_fig7
+For file “单2SC物态结果全真.txt”
+Each row of data represents:
+Beff_mev, λ_bar, m_max, lamd_1.4M, lamd_1.35M, f_mode_1.35M, R166, f_mode1.66M, R200, f_mode_2M, Rmmax, f_valuemmax
+For file “2SCtoCFL_fmode200结果.txt”
+Each row of data represents:
+Beff_crust_mev, Beff_core_mev, λ_bar_crust, λ_bar_core, m_max, lamd_140, lamd_135, f_mode_2M
+Using lamd_1.35M and f_mode_2M, Fig. 7 can be obtained.
